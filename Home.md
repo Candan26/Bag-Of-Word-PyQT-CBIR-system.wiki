@@ -12,5 +12,16 @@ To use program follow those steps:
 3)Download bof.pkl file.
 4)Configure the macro definitions in begining of code the most important ones described below:
   *SVM_TRAINED_FILE_LOCATION -> the location of bof file you must put exact path of the file in here for exp; 
-   SVM_TRAINED_FILE_LOCATION="home/user/desktop/testFolder/bof.pkl" (if you are using unix you can get your path with pwd command)
-  *SVM_TRAIN_PATH -> the location of train path the program trained by caltech 101 data set which can downloaded in this [this](http://www.vision.caltech.edu/Image_Datasets/Caltech101/)
+   for ubuntu;
+   $ cd desktop/testFolder
+   $ pwd 
+   copy result in SVM_TRAINED_FILE_LOCATION like 
+   SVM_TRAINED_FILE_LOCATION="home/user/desktop/testFolder/bof.pkl" 
+  *SVM_TRAIN_PATH -> the location of train path the program trained by caltech 101 data set which can downloaded 
+     in [this](http://www.vision.caltech.edu/Image_Datasets/Caltech101/) link. 
+     To use SVM_TRAIN_PATH;
+      A) create a directory in your local repository which is named train.
+      B) Extract caltech101 rar file inside in this directory.
+      C) write path name in to SVM_TRAIN_PATH
+    for ubuntu;
+    `wget http://www.vision.caltech.edu/Image_Datasets/Caltech101/101_ObjectCategories.tar.gz`
