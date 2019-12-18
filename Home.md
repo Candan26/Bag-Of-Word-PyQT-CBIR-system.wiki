@@ -37,4 +37,6 @@ To use program follow those steps:
       C) write path name in to SVM_TRAIN_PATH
     for ubuntu;
 
-`wget http://www.vision.caltech.edu/Image_Datasets/Caltech101/101_ObjectCategories.tar.gz`
+    `wget http://www.vision.caltech.edu/Image_Datasets/Caltech101/101_ObjectCategories.tar.gz`
+    `cp`
+    ``
