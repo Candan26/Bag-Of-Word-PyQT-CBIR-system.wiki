@@ -40,7 +40,13 @@ To use program follow those steps:
     `wget http://www.vision.caltech.edu/Image_Datasets/Caltech101/101_ObjectCategories.tar.gz`
      With using wget you will dowload caltech data set into the current folder after that create a directory 
      which is called train and copy the content into it.
+
     `mkdir train`
+
     `tar xvzf 101_ObjectCategories.tar.gz -C train/`
+
     `mv 101_ObjectCategories/* .`
+
     `rm -rf 101_ObjectCategories/`
+
+
