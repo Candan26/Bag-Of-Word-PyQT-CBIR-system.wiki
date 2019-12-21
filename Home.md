@@ -36,7 +36,11 @@ To use program follow those steps:
       B) Extract caltech101 rar file inside in this directory.
       C) write path name in to SVM_TRAIN_PATH
     for ubuntu;
-
+    first get the folder which your project exist after that use following command.
     `wget http://www.vision.caltech.edu/Image_Datasets/Caltech101/101_ObjectCategories.tar.gz`
-    `cp`
-    ``
+     With using wget you will dowload caltech data set into the current folder after that create a directory 
+     which is called train and copy the content into it.
+    `mkdir train`
+    `tar xvzf 101_ObjectCategories.tar.gz -C train/`
+    `mv 101_ObjectCategories/* .`
+    `rm -rf 101_ObjectCategories/`
