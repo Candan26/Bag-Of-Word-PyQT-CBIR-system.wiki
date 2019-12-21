@@ -5,15 +5,15 @@ To use program follow those steps:
 
 1) Dowload anaconda and anaconda-navigator 
 
-  A)Download opencv 2.4.11
+      A)Download opencv 2.4.11
 
-  B)Download pyQt5
+      B)Download pyQt5
 
-  C)Download googlesearch
+      C)Download googlesearch
 
-  D)Download google_image_download
+      D)Download google_image_download
 
-  E)Download matplot lib
+      E)Download matplot lib
 
 2)Install visual studio code and pull the code.
 
