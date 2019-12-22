@@ -36,27 +36,27 @@ To use program follow those steps: <br />
     `rm -rf 101_ObjectCategories/` <br />
     Get the name of train folder and write down in SVM_TRAIN_PATH for exp ; <br />
     SVM_TRAIN_PATH="home/user/desktop/testFolder/train"
-    * SVM_TEST_PATH -> to test path user need to follow same precedure as to "SVM_TRAIN_PATH". To test data set 
-    we used caltecth101 data set and we devided sets into 3 part which has higher rate from seventy percent 
-    lover than ten percent and avarage about forty procent.which are showed below:
-    # Around below 10 percent succes rate: 
-![TestbelowTenPercent](https://user-images.githubusercontent.com/21033733/71323169-57f2e880-24e1-11ea-9324-409ccb84af8c.png)
-
-# Around 40 percent succes rate:
-![TestbelowAround40](https://user-images.githubusercontent.com/21033733/71323223-e9faf100-24e1-11ea-88e6-1935c19471fc.png)
-
-# Above 70 percent:
-![above70](https://user-images.githubusercontent.com/21033733/71323268-57a71d00-24e2-11ea-94c3-b9650670a3b6.png)
-
-
-
-
-
-    To activate code you need do uncomment  #trainDataSet() method by removing "#" sign. The program test each 
+        To activate code you need do uncomment  #trainDataSet() method by removing "#" sign. The program test 
+    each 
     class and give you some logs on console screen after that it publish a histogram like above.<br />
     * GOOGLE_GIMAGE_OUTPUT_PATH -> This folder needen when a SVM prediction done. After prediction program 
     downloads images on this path temporarily for retrival process.
     * GOOGLE_GIMAGE_COUNT -> This is for to adjust how many image will be dowloaded according to svm 
     prediction<br />
     * GOOGLE_URL_COUNT -> This is for number of url which showed on gui to user from the svm prediction <br />
+
+    * SVM_TEST_PATH -> to test path user need to follow same precedure as to "SVM_TRAIN_PATH". To test data set 
+    we used caltecth101 data set and we devided sets into 3 part which has higher rate from seventy percent 
+    lover than ten percent and avarage about forty procent.which are showed below:
+    # Around below 10 percent succes rate: 
+![testBelov10](https://user-images.githubusercontent.com/21033733/71323952-1c105100-24ea-11ea-88ea-937bae3b95ed.png)
+
+# Around 40 percent succes rate:
+![testAround40](https://user-images.githubusercontent.com/21033733/71323927-aefcbb80-24e9-11ea-9be3-107f395bee95.png)
+
+
+# Above 70 percent:
+![testAbov70](https://user-images.githubusercontent.com/21033733/71323943-eec3a300-24e9-11ea-91aa-8752eec3afd7.png)
+
+
  
