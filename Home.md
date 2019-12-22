@@ -39,7 +39,19 @@ To use program follow those steps: <br />
     * SVM_TEST_PATH -> to test path user need to follow same precedure as to "SVM_TRAIN_PATH". To test data set 
     we used caltecth101 data set and we devided sets into 3 part which has higher rate from seventy percent 
     lover than ten percent and avarage about forty procent.whichare showed below
-    ![image below ten percent](/home/candan/Desktop/Captures/TestBelowTenPercent.png)
+    ![TestbelowTenPercent](https://user-images.githubusercontent.com/21033733/71323169-57f2e880-24e1-11ea-9324-409ccb84af8c.png)
+
+# B
+![TestbelowAround40](https://user-images.githubusercontent.com/21033733/71323223-e9faf100-24e1-11ea-88e6-1935c19471fc.png)
+
+
+
+#T
+![above70](https://user-images.githubusercontent.com/21033733/71323268-57a71d00-24e2-11ea-94c3-b9650670a3b6.png)
+
+
+
+
 
     To activate code you need do uncomment  #trainDataSet() method by removing "#" sign. The program test each 
     class and give you some logs on console screen after that it publish a histogram like above.
