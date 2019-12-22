@@ -7,7 +7,7 @@ To use program follow those steps: <br />
       A)Download opencv 2.4.11 <br />
         By default navigator does not have opencv 2.4.11 you may use  <br />
         `conda install -c menpo opencv` <br />
-      B)Download pyQt5 <br />
+      B)Download PyQt5 <br />
       C)Download googlesearch <br />
       D)Download google_image_download <br />
       E)Download matplot lib <br />
